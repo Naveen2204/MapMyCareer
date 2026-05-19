@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Career Guidance &amp; Mentorship Portal</title>
+    <link rel="stylesheet" href="stylen.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    
+    <div id="app">
+        <!-- Navigation -->
+        <nav id="navbar" class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="nav-brand">
+                        <i data-lucide="graduation-cap" class="nav-icon"></i>
+                        <span class="nav-title">MapMyCareer</span>
+                        
+                    </div>
+                    <div id="nav-menu" class="nav-menu">
+                        <!-- Dynamic navigation items will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="main-content" class="main-content">
+            <!-- Dynamic content will be inserted here -->
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-brand">
+                            <i data-lucide="graduation-cap" class="footer-icon"></i>
+                            <span class="footer-title">MapMyCareer</span>
+                        </div>
+                        <p class="footer-description">Empowering students with personalized career guidance and mentorship.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#recommendations">Career Guidance</a></li>
+                            <li><a href="#exams">Government Exams</a></li>
+                        
+                            <li><a href="https://www.chatbase.co/chatbot-iframe/qlDV_AUBAmTKYNBw_c0aM">AI Mentor</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Resources</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Study Materials</a></li>
+                            <li><a href="#">Career Guides</a></li>
+                            <li><a href="#">Success Stories</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <ul class="footer-links">
+                            <li><a href="mailto:support@careerportal.com">support@careerportal.com</a></li>
+                            <li><a href="tel:+91-1234567890">+91-1234567890</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Student Career Guidance Portal. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div id="modal-content" class="modal-content">
+            <!-- Dynamic modal content -->
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner hidden">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+    </div>
+    <h2>Career Options</h2>
+<div id="career-list" style="padding: 20px;"></div>
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="oAfZikkuNdKi63vTeNgEQ";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+
+</script>
+
+
+    <script src="appn.js"></script>
+</body>
+</html>
